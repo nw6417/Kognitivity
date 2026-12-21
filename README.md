@@ -1,3 +1,9 @@
+<div align="center">
+  <img src="static/favicon.png" width="120" alt="Kognitivity Logo">
+  <h1>Kognitivity</h1>
+  <p>Study Smarter.</p>
+</div>
+
 # Kognitivity
 
 **An AI-powered study assistant designed to make learning easier.**
