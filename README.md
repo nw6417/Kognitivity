@@ -12,6 +12,7 @@ Kognitivity helps students turn their study materials into organized learning re
 - **PDF Upload** --- Extract text from PDF study materials.
 - **Study Library** - Save, open, and manage your study materials.
 - **Clean Interface** ---- A modern workspace designed for studying.
+<img width="1520" height="805" alt="image" src="https://github.com/user-attachments/assets/6f77c67b-ac85-47d3-893b-a53c8b03a904" />
 
 ## Technologies Used
 
@@ -78,5 +79,4 @@ Kognitivity currently runs locally. Public deployment and remote AI access are p
 
 Created by **nw6417 (Nathan Workneh)**.
 
-<img width="1520" height="805" alt="image" src="https://github.com/user-attachments/assets/6f77c67b-ac85-47d3-893b-a53c8b03a904" />
 
